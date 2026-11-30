@@ -6,14 +6,19 @@ Computational linguist and AI engineer. I build LLM systems, measure whether the
 - **Research at the University of São Paulo.** PhD on cross-lingual transfer from Portuguese to Nheengatu, an Indigenous language of the Amazon, and low-resource machine translation.
 - **Technical writing.** Documentation and tutorials for four products, on sites I build with Docusaurus and React.
 
-### Selected work
+### Papers
 
-- **[Cross-Lingual Transfer from Portuguese to Nheengatu](https://acl-bg.org/proceedings/2026/LaTeLL%202026/pdf/2026.latell-1.6.pdf)**, LaTeLL 2026. [Code and data](https://github.com/rmaacario/nheengatu-crosslingual)
-- **Why proxy visual signals do not localize hallucinated spans**, SHROOM-Visions 2026. [Code](https://github.com/rmaacario/shroom-visions-2026)
-- **NLLB-200 fine-tuning for Guarani, Wixarika, Nahuatl and Bribri**, AmericasNLP 2026. [Code](https://github.com/rmaacario/americasnlp2026-usp)
-- **[Open-source LLMs vs. NMT systems on spatial language](https://teses.usp.br/teses/disponiveis/8/8139/tde-10122024-105745/en.html)**, master's thesis, USP. [Code and data](https://github.com/rmaacario/LLMs-vs.NMT-spatial-semantics-translation)
-- **[Evaluating RAG Systems for Hallucinations](https://wec.wiline.com/resources/rag-hallucination-eval)**, whitepaper, WiLine
-- **[docusaurus-theme-zoom-image](https://github.com/rmaacario/docusaurus-theme-zoom-image)**, open-source Docusaurus theme
+- [Cross-Lingual Transfer from Portuguese to Nheengatu: Evidence for Contact-Induced Convergence as a Computational Bridge](https://acl-bg.org/proceedings/2026/LaTeLL%202026/pdf/2026.latell-1.6.pdf), LaTeLL 2026. [Code and data](https://github.com/rmaacario/nheengatu-crosslingual)
+- [USP at SHROOM-Visions: Why Informative Proxy Visual Signals Do Not Localize Hallucinated Spans](https://aclanthology.org/2026.uncertainlp-main.47/), UncertaiNLP 2026. [Code](https://github.com/rmaacario/shroom-visions-2026)
+- [USP at AmericasNLP 2026 Shared Task: Culturally-Aware Image Captioning for Indigenous Languages via Vision-Language Models and Fine-Tuned Neural Machine Translation](https://aclanthology.org/2026.americasnlp-6.25/), AmericasNLP 2026. [Code](https://github.com/rmaacario/americasnlp2026-usp)
+- [Open-source LLMs vs. NMT Systems: Translating Spatial Language in EN-PT-br Subtitles](https://aclanthology.org/2024.amta-presentations.11/), AMTA 2024. [Code and data](https://github.com/rmaacario/LLMs-vs.NMT-spatial-semantics-translation)
+- [Spatial Information Challenges in English to Portuguese Machine Translation](https://aclanthology.org/2024.propor-1.71/), PROPOR 2024
+- [Master's thesis](https://teses.usp.br/teses/disponiveis/8/8139/tde-10122024-105745/en.html), University of São Paulo, 2024
+
+### Other work
+
+- [Evaluating RAG Systems for Hallucinations](https://wec.wiline.com/resources/rag-hallucination-eval), whitepaper, WiLine
+- [docusaurus-theme-zoom-image](https://github.com/rmaacario/docusaurus-theme-zoom-image), open-source Docusaurus theme
 
 ### Writing
 
