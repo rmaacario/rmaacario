@@ -1,22 +1,30 @@
-<div align=center >
-<img src="https://readme-typing-svg.herokuapp.com?font=Pacifico&size=25&color=FFFFFF&center=true&lines=Hi+there!+👋💻;I'm+Rafael+Macario,;a+computational+linguist,;technical+writer,;PhD+student,;and+data+sciece+enthusiast."
-/>
+## Hi, I'm Rafael
 
----
+Computational linguist and AI engineer. I build LLM systems, measure whether they actually work, and write the documentation people use them with.
 
-## 🛠️ My Skills
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,regex,tensorflow,pytorch,latex,r,js,react,html,css,docker,git" alt="Skill Icons">
-  </a>
+- **AI engineering at [WiLine Networks](https://www.wiline.com).** RAG chatbots over product documentation, a multi-signal hallucination detection framework, and the self-hosted stack behind them: LiteLLM, Langfuse, Promptfoo and DeepEval.
+- **Research at the University of São Paulo.** PhD on cross-lingual transfer from Portuguese to Nheengatu, an Indigenous language of the Amazon, and low-resource machine translation.
+- **Technical writing.** Documentation and tutorials for four products, on sites I build with Docusaurus and React.
+
+### Selected work
+
+- **[Cross-Lingual Transfer from Portuguese to Nheengatu](https://acl-bg.org/proceedings/2026/LaTeLL%202026/pdf/2026.latell-1.6.pdf)**, LaTeLL 2026. [Code and data](https://github.com/rmaacario/nheengatu-crosslingual)
+- **Why proxy visual signals do not localize hallucinated spans**, SHROOM-Visions 2026. [Code](https://github.com/rmaacario/shroom-visions-2026)
+- **NLLB-200 fine-tuning for Guarani, Wixarika, Nahuatl and Bribri**, AmericasNLP 2026. [Code](https://github.com/rmaacario/americasnlp2026-usp)
+- **[Open-source LLMs vs. NMT systems on spatial language](https://teses.usp.br/teses/disponiveis/8/8139/tde-10122024-105745/en.html)**, master's thesis, USP. [Code and data](https://github.com/rmaacario/LLMs-vs.NMT-spatial-semantics-translation)
+- **[Evaluating RAG Systems for Hallucinations](https://wec.wiline.com/resources/rag-hallucination-eval)**, whitepaper, WiLine
+- **[docusaurus-theme-zoom-image](https://github.com/rmaacario/docusaurus-theme-zoom-image)**, open-source Docusaurus theme
+
+### Writing
+
+Tutorials on self-hosting the Hermes Agent, deploying OpenClaw and evaluating models with Promptfoo, in the [WiLine Edge Cloud docs](https://wec.wiline.com/docs/tutorials/).
+
+### Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,fastapi,docker,git,ts,react,latex,r" alt="Python, PyTorch, TensorFlow, FastAPI, Docker, Git, TypeScript, React, LaTeX, R">
 </p>
 
----
+### Find me
 
-## 🎧 Now Playing on Spotify
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=12148060010&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&bar_color=53b14f&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
-
----
-## 📊 Top Languages
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rmaacario&hide_progress=true)
-</div>
+[LinkedIn](https://www.linkedin.com/in/rafaelmacariofernandes) · [Portfolio](https://rmaacario.github.io/portfolio/) · [Google Scholar](https://scholar.google.com/citations?user=OoIPg3AAAAAJ&hl=en) · [ACL Anthology](https://aclanthology.org/people/rafael-fernandes/) · [ORCID](https://orcid.org/0000-0002-6742-3206)
